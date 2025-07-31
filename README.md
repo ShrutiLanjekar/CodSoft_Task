@@ -53,3 +53,7 @@ This repository contains projects completed as part of the **CodSoft Internship*
 ```powershell
 Get-ChildItem -Directory
 ```
+
+> **Note:**  
+> The original datasets `fraudTrain.csv` and `fraudTest.csv` are **not included** in this repository due to their large size (over 100 MB each), which exceeds GitHub's file size limits.  
+> To run the notebook, please download the datasets from [Kaggle - Credit Card Fraud Detection](https://www.kaggle.com/datasets/kartik2112/fraud-detection) and place them in the `Credit Card Fraud Detection` folder.
