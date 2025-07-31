@@ -2,6 +2,8 @@
 
 This repository contains projects completed as part of the **CodSoft Internship**.
 
+---
+
 ## 🔹 Task 1: Spam SMS Detection
 
 📁 Folder: `Spam SMS Detection`  
@@ -9,7 +11,7 @@ This repository contains projects completed as part of the **CodSoft Internship*
 - Used TF-IDF vectorization and models like Naive Bayes, Logistic Regression, and LinearSVC  
 - Best model: **LinearSVC** with ~97% accuracy  
 
- [Explore Folder](./Spam%20SMS%20Detection)
+[Explore Folder](./Spam%20SMS%20Detection)
 
 ---
 
@@ -20,14 +22,34 @@ This repository contains projects completed as part of the **CodSoft Internship*
 - Compared Logistic Regression, Random Forest, and Gradient Boosting  
 - Best model: **Gradient Boosting** with ~86% accuracy  
 
- [Explore Folder](./Customer%20churn%20prediction)
+[Explore Folder](./Customer%20churn%20prediction)
 
 ---
 
-##  Tools Used
-- Python, Pandas, Scikit-learn, Joblib, Matplotlib
+## 🔹 Task 3: Credit Card Fraud Detection
+
+📁 Folder: `Credit Card Fraud Detection`  
+- Built a machine learning pipeline to detect **fraudulent transactions**
+- Used highly imbalanced datasets: `fraudTrain.csv` and `fraudTest.csv`
+- Implemented models like Logistic Regression, Decision Tree, and Random Forest
+- Performed:
+  - Feature Engineering
+  - Data Preprocessing & Balancing
+  - Model Training and Evaluation
+- Best model: **Random Forest** with high precision and recall on minority class (fraud)
+
+[Explore Folder](./Credit%20Card%20Fraud%20Detection)
+
+---
+
+## 🛠️ Tools Used
+- Python, Pandas, Scikit-learn, Joblib, Matplotlib, Seaborn
 - Jupyter Notebook, VS Code
 
 ---
 
 > These projects were built for learning, model comparison, and deployment practice.
+
+```powershell
+Get-ChildItem -Directory
+```
