@@ -1,0 +1,5 @@
+1. Jupyter
+2. pandas
+3. seaborn
+4. scikit-learn
+5. joblib
